@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookWorm</title>
+    <link rel="shortcut icon" href="./img/title.png" class="title" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <header>
+      <p>BookWorm.com | Products Page</p>
+    </header>
+    <main>
+      <div id="search">
+        <input placeholder="search name" id="search-input" type="text" />
+        <div>
+          <button class="filter selected" data-filter="all">All</button>
+          <button class="filter" data-filter="romantic">Romantic</button>
+          <button class="filter" data-filter="text">Text</button>
+          <button class="filter" data-filter="series">Series</button>
+        </div>
+        <div id="search-price">
+          <input type="number" placeholder="search price" />
+          <button>Search</button>
+        </div>
+      </div>
+      <div id="products">
+        <div class="product-item" data-category="romantic">
+          <img class="image" src="./img/archees voice.png" alt="" data-filter=""/>
+          <p>Archer's voice</p>
+          <!-- <p>autor:Mia Sheridan</p> -->
+          <span>$ 20</span>
+        </div>
+
+        <div class="product-item" data-category="romantic">
+          <img src="./img/five feet apart.png" alt="" class="image"/>
+          <p>Five Feet Apart</p>
+          <span>$ 10</span>
+        </div>
+
+        <div class="product-item" data-category="series">
+          <img src="./img/love.png" alt="" class="image"/>
+          <p>Twisted-Love</p>
+          <span>$ 30</span>
+        </div>
+
+        <div class="product-item" data-category="series">
+          <img src="./img/Twisted-Games.png" alt="" class="image"/>
+          <p>Twisted-Games</p>
+          <span>$ 30</span>
+        </div>
+
+        <div class="product-item" data-category="series">
+          <img src="./img/hate.png" alt="" class="image"/>
+          <p>Twisted-Hate</p>
+          <span>$ 30</span>
+        </div>
+
+        <div class="product-item" data-category="series">
+          <img src="./img/lies.png" alt="" class="image"/>
+          <p>Twisted-Lies</p>
+          <span>$ 30</span>
+        </div>
+
+        <div class="product-item" data-category="romantic">
+          <img src="./img/if only i had told her.png" alt="" class="image"/>
+          <p>If Only I Had Told Her</p>
+          <span>$ 50</span>
+        </div>
+
+        <div class="product-item" data-category="romantic">
+          <img src="./img/if-he-had-been-with-me.png" alt="" class="image"/>
+          <p>If He Had Been With Me</p>
+          <span>$ 50</span>
+        </div>
+
+        <div class="product-item" data-category="text">
+          <img src="./img/her.png" alt="" class="image"/>
+          <p>Her</p>
+          <span>$ 5</span>
+        </div>
+
+        <div class="product-item" data-category="romantic">
+          <img src="./img/icebreaker.png" alt="" class="image"/>
+          <p>IcebBeaker</p>
+          <span>$ 30</span>
+        </div>
+        <div class="product-item" data-category="romantic">
+          <img src="./img/wildfire.png" alt="" class="image"/>
+          <p>WildFire</p>
+          <span>$ 20</span>
+        </div>
+      </div>
+    </main>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
